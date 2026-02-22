@@ -1,0 +1,254 @@
+[
+  {
+    "region": "apac",
+    "service": "catalog",
+    "latency_ms": 171.16,
+    "timestamp": 20250301,
+    "uptime": 97.406
+  },
+  {
+    "region": "apac",
+    "service": "catalog",
+    "latency_ms": 222.36,
+    "timestamp": 20250302,
+    "uptime": 97.19
+  },
+  {
+    "region": "apac",
+    "service": "checkout",
+    "latency_ms": 226.87,
+    "timestamp": 20250303,
+    "uptime": 97.381
+  },
+  {
+    "region": "apac",
+    "service": "payments",
+    "latency_ms": 146.52,
+    "timestamp": 20250304,
+    "uptime": 99.276
+  },
+  {
+    "region": "apac",
+    "service": "recommendations",
+    "latency_ms": 192.2,
+    "timestamp": 20250305,
+    "uptime": 99.382
+  },
+  {
+    "region": "apac",
+    "service": "recommendations",
+    "latency_ms": 104.55,
+    "timestamp": 20250306,
+    "uptime": 99.11
+  },
+  {
+    "region": "apac",
+    "service": "payments",
+    "latency_ms": 171.35,
+    "timestamp": 20250307,
+    "uptime": 97.877
+  },
+  {
+    "region": "apac",
+    "service": "analytics",
+    "latency_ms": 177.76,
+    "timestamp": 20250308,
+    "uptime": 98.524
+  },
+  {
+    "region": "apac",
+    "service": "analytics",
+    "latency_ms": 194.28,
+    "timestamp": 20250309,
+    "uptime": 97.677
+  },
+  {
+    "region": "apac",
+    "service": "catalog",
+    "latency_ms": 150,
+    "timestamp": 20250310,
+    "uptime": 97.693
+  },
+  {
+    "region": "apac",
+    "service": "catalog",
+    "latency_ms": 200.41,
+    "timestamp": 20250311,
+    "uptime": 99.295
+  },
+  {
+    "region": "apac",
+    "service": "recommendations",
+    "latency_ms": 112.91,
+    "timestamp": 20250312,
+    "uptime": 98.154
+  },
+  {
+    "region": "emea",
+    "service": "checkout",
+    "latency_ms": 163.07,
+    "timestamp": 20250301,
+    "uptime": 97.625
+  },
+  {
+    "region": "emea",
+    "service": "checkout",
+    "latency_ms": 215.14,
+    "timestamp": 20250302,
+    "uptime": 97.2
+  },
+  {
+    "region": "emea",
+    "service": "support",
+    "latency_ms": 188.28,
+    "timestamp": 20250303,
+    "uptime": 99.004
+  },
+  {
+    "region": "emea",
+    "service": "payments",
+    "latency_ms": 186.97,
+    "timestamp": 20250304,
+    "uptime": 97.218
+  },
+  {
+    "region": "emea",
+    "service": "recommendations",
+    "latency_ms": 118.66,
+    "timestamp": 20250305,
+    "uptime": 97.418
+  },
+  {
+    "region": "emea",
+    "service": "payments",
+    "latency_ms": 170.81,
+    "timestamp": 20250306,
+    "uptime": 97.237
+  },
+  {
+    "region": "emea",
+    "service": "payments",
+    "latency_ms": 156.8,
+    "timestamp": 20250307,
+    "uptime": 98.499
+  },
+  {
+    "region": "emea",
+    "service": "checkout",
+    "latency_ms": 121.81,
+    "timestamp": 20250308,
+    "uptime": 98.555
+  },
+  {
+    "region": "emea",
+    "service": "payments",
+    "latency_ms": 131,
+    "timestamp": 20250309,
+    "uptime": 99.213
+  },
+  {
+    "region": "emea",
+    "service": "checkout",
+    "latency_ms": 234.42,
+    "timestamp": 20250310,
+    "uptime": 99.287
+  },
+  {
+    "region": "emea",
+    "service": "recommendations",
+    "latency_ms": 198.55,
+    "timestamp": 20250311,
+    "uptime": 97.444
+  },
+  {
+    "region": "emea",
+    "service": "analytics",
+    "latency_ms": 177.62,
+    "timestamp": 20250312,
+    "uptime": 98.738
+  },
+  {
+    "region": "amer",
+    "service": "support",
+    "latency_ms": 200.65,
+    "timestamp": 20250301,
+    "uptime": 97.761
+  },
+  {
+    "region": "amer",
+    "service": "checkout",
+    "latency_ms": 167.97,
+    "timestamp": 20250302,
+    "uptime": 97.454
+  },
+  {
+    "region": "amer",
+    "service": "payments",
+    "latency_ms": 105.04,
+    "timestamp": 20250303,
+    "uptime": 99.026
+  },
+  {
+    "region": "amer",
+    "service": "catalog",
+    "latency_ms": 126.35,
+    "timestamp": 20250304,
+    "uptime": 98.128
+  },
+  {
+    "region": "amer",
+    "service": "catalog",
+    "latency_ms": 121.5,
+    "timestamp": 20250305,
+    "uptime": 99.132
+  },
+  {
+    "region": "amer",
+    "service": "catalog",
+    "latency_ms": 203.04,
+    "timestamp": 20250306,
+    "uptime": 98.995
+  },
+  {
+    "region": "amer",
+    "service": "checkout",
+    "latency_ms": 215.62,
+    "timestamp": 20250307,
+    "uptime": 98.135
+  },
+  {
+    "region": "amer",
+    "service": "catalog",
+    "latency_ms": 151.59,
+    "timestamp": 20250308,
+    "uptime": 99.316
+  },
+  {
+    "region": "amer",
+    "service": "analytics",
+    "latency_ms": 165.67,
+    "timestamp": 20250309,
+    "uptime": 98.483
+  },
+  {
+    "region": "amer",
+    "service": "checkout",
+    "latency_ms": 148.66,
+    "timestamp": 20250310,
+    "uptime": 97.169
+  },
+  {
+    "region": "amer",
+    "service": "support",
+    "latency_ms": 126.16,
+    "timestamp": 20250311,
+    "uptime": 98.942
+  },
+  {
+    "region": "amer",
+    "service": "checkout",
+    "latency_ms": 197.07,
+    "timestamp": 20250312,
+    "uptime": 98.293
+  }
+]
